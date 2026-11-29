@@ -29,5 +29,5 @@ const closeMenu = () => {
     <section id="space" class="space"><div class="space-image"><div class="window"></div><div class="table"></div><div class="vase"></div></div><div class="space-copy"><p class="eyebrow">A PLACE TO LINGER</p><h2>把时间留给<br><em>一张餐桌。</em></h2><p>窗外是城市的流动，窗内有一盏灯、一壶茶和不赶时间的晚餐。无论独自小坐，还是与朋友相聚，这里都为你留出恰好的位置。</p><a class="text-link" href="#visit">看看我们的空间 <span>→</span></a></div></section>
     <section id="visit" class="visit"><div><p class="eyebrow">COME DINE WITH US</p><h2>今晚，<em>一起吃饭吧。</em></h2></div><div class="visit-details"><p>中国·上海市静安区<br>愚园路 88 号，1F</p><p>周一至周日<br>11:30 — 14:00 · 17:30 — 22:00</p><a class="button button-light" href="tel:021-58888888">预约餐桌 <span>↗</span></a></div></section>
   </main>
-  <footer><a class="brand" href="#top"><span>拾光</span><i>TABLE</i></a><p>© 2024 SHIGUANG TABLE</p><div><a href="#">小红书</a><a href="#">微信</a><a href="#">Instagram</a></div></footer>
+  <footer><a class="brand" href="#top"><span>拾光</span><i>TABLE</i></a><p>© 2026 SHIGUANG TABLE</p><div><a href="#">小红书</a><a href="#">微信</a><a href="#">Instagram</a></div></footer>
 </template>
