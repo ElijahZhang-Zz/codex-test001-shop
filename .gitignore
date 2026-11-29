@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+# Local environment and logs
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+
+# Editor and operating-system metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
